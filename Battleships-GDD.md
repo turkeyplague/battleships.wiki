@@ -1,13 +1,13 @@
-Welcome to the battleships wiki!
+#Welcome to the battleships wiki!
 
-1. Team and Title Details
+##Team and Title Details
 
-2. Overview of the gameplay.
+##Overview of the gameplay.
 
-3. Gamescreens and flow.
+##Gamescreens and flow.
 
-4. UserInterface
+##UserInterface
 
-5. Gameplay
+##Gameplay
 
-6. Assets:
+##Assets:
