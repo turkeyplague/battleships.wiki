@@ -9,6 +9,13 @@
 ##UserInterface
 
 ##Gameplay
+**Set Up:**
+Players set up their boards secretly, placing the five ships in any horizontal or vertical manner they choose, so long as the ships do not overlap.
+**Play:**
+Players take in turns selecting cells on the board that they think may contain a section of their opponents ships. If a player successfully chooses a cell containing a ship, the game will display the word “HIT!” and register that cell as a ‘hit’ cell on both player’s screens. A hit ship will be displayed by a damaged ship section of the appropriate type. If a player chooses a cell that is empty, the game will display the word “MISS!” and register that cell on that player’s screen as a ‘miss’.
 
+A ship that has all of it’s sections ‘hit’ will be declared ‘sunk’. At this point the game will display the words “SHIP SUNK!” to alert the player that the ship has had all of its sections destroyed. This information can be useful to players as they will be able to design their ship layouts in such a manner as to confuse their opponent about which direction their ships are arranged (such as placing two ships perpendicular so as to convince their opponent that they have destroyed a larger ship than expected, given that they have also hit the adjoining section of the other ship).
+
+Play will continue until one player has no more surviving ships, at which point the game will display the respective “WIN!” and “LOSE!” on the player’s screens.
 ##Assets:
 Below is a list of assets required for Battleships
