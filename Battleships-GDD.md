@@ -20,6 +20,7 @@ Battleships
 [[ui.png]]
 
 ##UserInterface
+The Battleships gameplay interface takes care of most of the UI components. The player is able to select target cells and to launch a missile; a hit will indicate whether or not the shot wa successful and play the appropriate sound. This will end the turn and a message will display to indicate that it is the opponent’s turn. A successful hit from the opponent will cause an explosion to display on the ship that was hit, else it will create a splash to indicate a miss.
 
 ##Gameplay
 **Set Up:**
