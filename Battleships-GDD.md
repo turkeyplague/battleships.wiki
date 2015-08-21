@@ -8,6 +8,7 @@ Battleships
 ##Overview of the gameplay.
 
 ##Gamescreens and flow.
+[[ui.png]]
 
 ##UserInterface
 
