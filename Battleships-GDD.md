@@ -10,7 +10,8 @@
 
 ##Gameplay
 **Set Up:**
-Players set up their boards secretly, placing the five ships in any horizontal or vertical manner they choose, so long as the ships do not overlap.
+Players set up their boards secretly, placing the five ships in any horizontal or vertical manner they choose, so long as the ships do not overlap.  
+
 **Play:**
 Players take in turns selecting cells on the board that they think may contain a section of their opponents ships. If a player successfully chooses a cell containing a ship, the game will display the word “HIT!” and register that cell as a ‘hit’ cell on both player’s screens. A hit ship will be displayed by a damaged ship section of the appropriate type. If a player chooses a cell that is empty, the game will display the word “MISS!” and register that cell on that player’s screen as a ‘miss’.
 
