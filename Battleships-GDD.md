@@ -11,3 +11,4 @@
 ##Gameplay
 
 ##Assets:
+Below is a list of assets required for Battleships
