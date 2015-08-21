@@ -34,4 +34,8 @@ A ship that has all of it’s sections ‘hit’ will be declared ‘sunk’. At
 
 Play will continue until one player has no more surviving ships, at which point the game will display the respective “WIN!” and “LOSE!” on the player’s screens.
 ##Assets:
-Below is a list of assets required for Battleships
+**Images:**
+Ship front section, ship middle section, ship rear section, successful hit, failed hit, grid cells, explosion anim frames, damage overlay (shows player destroyed sections), game boarder (shows A-J down, 1-10 across), cell highlight (shows selected cell, shows ‘miss’ cells).  
+
+**Sounds:**
+Bomb drop, water splash, explosion, background music, title screen music, victory/lose music.
