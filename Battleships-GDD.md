@@ -7,6 +7,15 @@ Nicholas Coetzee, Hayden Witting and Andrew Hill
 Battleships
 ##Overview of the gameplay.
 
+**Short Description of the Story**: A naval battle during world war 1 (based on the time the paper game was invented)
+
+**Target Platform:** Tablets, they would make a game of this type intuitive and easy to play
+
+**Visual Style:** Somewhat realistic, with 3D ships that bob around on a dynamically animated ocean, while still conforming to the rules of the game. This would take advantage of the latest hardware available on tablets, and would look impressive and appealing.
+
+**Audio style:** Militaristic band music, marching anthems
+
+
 ##Gamescreens and flow.
 [[ui.png]]
 
