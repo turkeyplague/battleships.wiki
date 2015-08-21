@@ -1,7 +1,10 @@
 #Welcome to the battleships wiki!
 
 ##Team and Title Details
-
+**Team Members:**
+Nicholas Coetzee, Hayden Witting and Andrew Hill  
+**Game Title:**
+Battleships
 ##Overview of the gameplay.
 
 ##Gamescreens and flow.
