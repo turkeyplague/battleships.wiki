@@ -1,0 +1,20 @@
+This is a list of files included in the project as well as a short description of their function.
+
+* DiscoveryController.vb - Handles the Battle Phase
+
+* DeploymentController -  Controls the players’ actions
+
+* GameController - Responsible for controlling the game, managing user input, and displaying the current state of the game.
+
+* EndingGameController - Responsible for managing the interactions at the end of a game.
+
+* GameLogic - Initialises game window, music and freeing of resources
+
+* GameState - Represents the state of the battleships game play. Controls actions and view displayed to the player.
+
+* HighScoreController - Controls displaying and collecting high score data
+
+* MenuController - The menu controller handles athe drawing and user interactios from the menus in the game: main menu, game menu and settings menu.
+
+* Utility Functions - Includes a number of utility methods for drawing and interacting with the mouse
+
