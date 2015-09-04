@@ -11,3 +11,4 @@ Not Working:
 * Game does not track mouse selection properly, ships jump around screen instead of going to designated grid point. Because of this, can be difficult to select game start.
 * High Score does not store data properly
 * Ship orientation does not work at all
+*If the AI hits a ship it destroys it in one shot
