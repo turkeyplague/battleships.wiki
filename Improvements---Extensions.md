@@ -1,1 +1,3 @@
 * “You Lose” screen is totally lame; recommend switching out the graphic for something better and centering it correctly.
+* More feedback to the player when they successfully register a hit (some kind of explosion image etc).
+* Information on the result of both the Player and AI turn needs to be more noticeable, text at bottom of screen hard to see.
